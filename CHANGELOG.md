@@ -4,3 +4,4 @@
 - 2025-07-28: add CI workflow
 - 2025-07-28: style landing page
 - 2025-07-30: update license headers
+- 2025-07-31: reduce contract size
