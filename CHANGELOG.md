@@ -6,3 +6,4 @@
 - 2025-07-30: update license headers
 - 2025-07-31: reduce contract size
 - 2025-07-31: optimize tokenURI loop
+- 2025-08-02: wire up wallet connect
