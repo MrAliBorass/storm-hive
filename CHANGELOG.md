@@ -11,3 +11,4 @@
 - 2025-08-04: refactor contract for gas efficiency
 - 2025-08-04: clean up unused imports
 - 2025-08-06: add security notes
+- 2025-08-06: add opensea metadata fields
